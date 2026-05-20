@@ -1,12 +1,12 @@
 <?php
-require_once("../j_videos/private/conexion.php");
+require_once("../private/conexion.php");
 
-class MainController {
+class LoginController {
 
     protected $Conexion = ""; // Conexion string that completes the process of the conexion.
 
-    function prompt_out() {
-        echo '<form action="" method="POST"> <!-- File action: comes from PHP.-->
+    public function prompt_out() {
+        return '<form action="" method="POST"> <!-- File action: comes from PHP.-->
                 <label for="user_id" class="labe_container">
                     Username:
                     <input type="text" name="username" id="user_id">
@@ -20,11 +20,11 @@ class MainController {
             </form>';
     }
 
-    function get_connected($conn) {
-        $conexion_custom_string = "";
+    // function get_connected($conn) {
+    //     $conexion_custom_string = "";
 
-        return $conexion_custom_string;
-    }
+    //     return $conexion_custom_string;
+    // }
 
 }
 

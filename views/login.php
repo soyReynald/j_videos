@@ -1,4 +1,4 @@
-<?php include_once("controllers/LoginController.php"); ?>
+<?php include("../controllers/LoginController.php"); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,7 +10,8 @@
 <body>
     <!-- Views show up -->
     <?php
-        // LoginController::prompt_out();
+        $LoginController = new LoginController();
+        echo $LoginController->prompt_out();
     ?>
 </body>
 </html>
