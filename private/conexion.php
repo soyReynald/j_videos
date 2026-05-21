@@ -2,15 +2,16 @@
 $server = "localhost";
 $username = "root";
 $password = "";
-$db = "placehoder_name";
+$db = "j_videos";
 
-// $conn = new mysqli($server, $username, $password, $db);
+$conn = new mysqli($server, $username, $password, $db);
 
-// if (!$conn->connect_error) {
-//     echo "Connected succesfully";
-// } else {
-//     die($conn->error);
-// }
+if (!$conn->connect_error) {
+    // echo "Connected succesfully";
+    header("Location: /j_videos/index.html");
+} else {
+    die($conn->error);
+}
 
-// $conn->close();
+$conn->close();
 ?>
