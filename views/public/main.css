@@ -5,3 +5,8 @@
 .label_container {
     margin-top: 4%;
 }
+
+.navbar_style a{
+    display: block;
+}
+
