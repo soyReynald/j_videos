@@ -6,8 +6,7 @@ a {
   text-decoration: none;
 }
 
-/* --------------------- */
-.ul {
+ul {
   background-color: #004548;
   padding: 0 20px;
   min-height: 55px;
@@ -16,24 +15,24 @@ a {
   max-width: 1100px;
   border-radius: 10px;
 }
-.ul > li {
+ul > li {
   color: #fff;
   float: left;
   padding: 18px 12px;
   font-size: 17px;
 }
-.ul > li > a {
+ul > li > a {
   color: #fff;
 }
-.ul .menu {
+ul .menu {
   position: relative;
 }
-.ul .menu:hover .submenu {
+ul .menu:hover .submenu {
   display: block;
   z-index: 2;
-  transition: all 0.3s ease-in-out;
+  transition: all 03s ease-in-out;
 }
-.ul .menu .submenu {
+ul .menu .submenu {
   position: absolute;
   top: 48px;
   left: 0;
@@ -44,7 +43,7 @@ a {
   transition: all 0.3s ease-in-out;
   display: none;
 }
-.ul .menu .submenu:before {
+ul .menu .submenu:before {
   content: "";
   border-left: 10px solid transparent;
   border-right: 10px solid transparent;
@@ -53,13 +52,20 @@ a {
   left: 20px;
   top: -9px;
 }
-.ul .menu .submenu li {
+ul .menu .submenu li {
   padding: 5px;
 }
-.ul .menu .submenu li a {
+ul .menu .submenu li a {
   color: #777;
 }
-.ul .menu .submenu li a:hover {
+ul .menu .submenu li a:hover {
   color: #f00;
   transition: all 0.3s ease-in-out;
+}
+
+#navbar_homepage button {
+    margin-top: 2%;
+    background: transparent;
+    color: white;
+    border: none;
 }
