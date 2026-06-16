@@ -5,15 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="main.css" rel="stylesheet" />
     <title>Jesus Christ alike videos</title>
+    <style>
+        #logo_container {
+            margin-left: auto;
+            margin-right: auto;
+            width: 190px;
+            position: relative;
+            display: block;
+        }
+    </style>
 </head>
-<body>
+<body style="background-color: #353535;">
     <container>
         <header style="position: relative;">
-            <h1>Jesus ALIKE Videos</h1>
             <!-- LOGO may be here -->
-             <div style="border: 1px solid #000; border-radius: 5px;">
-                <span>Username: <i>@soyReynald</i></span>
-             </div>
+            <span id="logo_container">
+                <img src="img/public/Jesus alike videos PROJECT - logo.jpg" alt="Logo" width="190"/>
+            </span>
+
+                <!-- <span>Username: <i>@soyReynald</i></span> -->
 
              <div style="right: 0; position: absolute; margin-right: 4%;">
                 <canvas>
@@ -23,6 +33,7 @@
 
              <!-- Menu -->
                 <!-- Navigation bar -->
+                 <nav>
                 <button id="show_menu_icon" style="float: left;" onclick="javascript:hideNavBar()">☰</button>
                 <ul id="navbar_homepage" class="navbar_style">
                     <button onclick="javascript:hideNavBar()" style="float: left;">↑</button>
@@ -41,6 +52,7 @@
                     <li>About</li>
                     <li>Contact Us</li>
                 </ul>
+                </nav>
         </header>
     </container>
     <script src="./views/src/main.js"></script>
