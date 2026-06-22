@@ -1,12 +1,14 @@
 function hideNavBar() {
-  var x = document.querySelector(".navbar_style");
-  var hamburguer_icon = document.querySelector("#show_menu_icon");
+  var nav_bar = document.querySelector(".navbar_style");
+  var menu_icon = document.querySelector("#show_menu_icon");
 
-  if (x.style.display === "none") {
-    hamburguer_icon.style.display = "none";
-    x.style.display = "block";
+
+  if (nav_bar.style.display === "none") {
+    menu_icon.style.display = "none";
+    nav_bar.style.display = "block";
   } else {
-    hamburguer_icon.style.display = "block";
-    x.style.display = "none";
+    menu_icon.classList.add("floating_menu_overAnimation");
+    menu_icon.style.display = "block";
+    nav_bar.style.display = "none";
   }
 }
