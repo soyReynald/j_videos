@@ -15,6 +15,7 @@ class LoginController {
 
     public function prompt_out() {
         return '<form action="" method="POST"> 
+                <h2>Loguin</h2>
                 <!-- File action: comes from PHP.-->
                 <label for="user_id" class="labe_container">
                     Username:

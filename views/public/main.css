@@ -22,10 +22,18 @@
     margin-top: 180px;
 }
 
+.container.login h2 {
+    margin-bottom: 2%;
+}
 
 .input_loguin {
-    display: inline-block;
+    display: block;
 }
+
+.container.login form input {
+    margin-top: 2%;
+}
+
 
 /** Random style section **/
 
