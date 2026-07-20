@@ -2,11 +2,40 @@
 * From: Reynald Manuel Rodriguez Ramirez.
 * Date: 5/15/2026.
 */
+
+/** General style section **/
+
+/**** RESET little common styling ****/
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/** Login style section **/
+
+.container.login {
+    max-width: 250px;
+    margin: 0px auto;
+    display: flex;
+    flex-wrap: nowrap;
+    margin-top: 180px;
+}
+
+
+.input_loguin {
+    display: inline-block;
+}
+
+/** Random style section **/
+
+/* ...
+
+/** Homepage styling **/
 .label_container {
     margin-top: 4%;
 }
 
-.navbar_style a{
+.navbar_style a {
     display: block;
 }
-
