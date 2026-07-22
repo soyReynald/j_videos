@@ -20,6 +20,9 @@
     display: flex;
     flex-wrap: nowrap;
     margin-top: 180px;
+    background-color: rgb(146, 61, 61);
+    padding: 2.2%;
+    border-radius: 5px;
 }
 
 .container.login h2 {
@@ -46,4 +49,12 @@
 
 .navbar_style a {
     display: block;
+}
+
+.submit_btn, .register_btn {
+    padding: 5px;
+    background-color: black;
+    color: white;
+    border-width: 0px;
+    cursor: pointer;
 }
