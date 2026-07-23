@@ -10,7 +10,10 @@ class LoginController {
         // Is missing the right button to the registration.
         include '../private/conexion.php';
 
-        $this->info_string = $_GLOBALS['info_conexion'];
+        // This part is not being used.
+        if (isset($_GLOBALS)) {
+            $this->info_string = $_GLOBALS['info_conexion'];
+        }
     }
 
     public function prompt_out() {
