@@ -17,7 +17,7 @@ class LoginController {
     }
 
     public function prompt_out() {
-        return '<form action="" method="POST"> 
+        return '<form action="../models/MainProcess.php" method="POST"> 
                 <h2>Loguin</h2>
                 <!-- File action: comes from PHP.-->
                 <label for="user_id" class="labe_container">
@@ -27,7 +27,7 @@ class LoginController {
 
                 <label for="user_pw" class="labe_container">
                     Password:
-                    <input type="password" class="input_loguin" name="username" id="user_pw">
+                    <input type="password" class="input_loguin" name="password" id="user_pw">
                 </label>
 
                 <input type="submit" class="submit_btn" value="Send"/>
